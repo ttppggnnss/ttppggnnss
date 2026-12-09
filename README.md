@@ -57,14 +57,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-### test
-
-[https://beta.pay.naver.com/member/settings](https://beta.pay.naver.com/member/settings)
-
-[https://alpha.pay.naver.com/member/settings](https://alpha.pay.naver.com/member/settings)
-
-[https://beta-member.pay.naver.com/settings/playground](https://beta-member.pay.naver.com/settings/playground)
-
-[https://beta-member.pay.naver.com/settings/face-sign/ready](https://beta-member.pay.naver.com/settings/face-sign/ready)
-
